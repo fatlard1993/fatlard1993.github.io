@@ -1,0 +1,11 @@
+# fatlard1993.github.io
+
+> Project sites by fatlard1993. The one with content is ender index, a search for Minecraft mods and modpacks found where their source code lives.
+
+## Sites
+
+- [ender index](https://fatlard1993.github.io/ender-index/): Minecraft mods and modpacks, each mod's jars read for game versions, loaders and dependencies and scanned for what their code can reach. Its own summary is at [llms.txt](https://fatlard1993.github.io/ender-index/llms.txt).
+
+## Optional
+
+- [ender](https://github.com/fatlard1993/ender-launcher): the Minecraft launcher that installs from ender index
