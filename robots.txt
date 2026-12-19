@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fatlard1993.github.io/ender-index/sitemap.xml
+Sitemap: https://fatlard1993.github.io/paude/sitemap.xml
