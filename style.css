@@ -1,0 +1,81 @@
+:root {
+	color-scheme: dark;
+	--back: #1a1a1a;
+	--raised: #232425;
+	--line: #35383b;
+	--text: #e6e8ea;
+	--quiet: #a9afb5;
+	--link: #7db7ea;
+}
+
+* { box-sizing: border-box; }
+
+body {
+	margin: 0;
+	background: var(--back);
+	color: var(--text);
+	font: 16px/1.55 system-ui, sans-serif;
+}
+
+main { max-width: 1160px; margin: 0 auto; padding: 40px 20px 72px; }
+
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.1; letter-spacing: -0.02em; }
+h2 { margin: 56px 0 8px; font-size: 1.5rem; line-height: 1.25; }
+p { max-width: 68ch; margin: 8px 0 16px; }
+.lead { margin: 14px 0 36px; color: var(--quiet); font-size: 1.15rem; }
+
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 4px; }
+
+ul { margin: 0; padding: 0; list-style: none; }
+
+.sites { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 20px; }
+.sites a {
+	display: block;
+	height: 100%;
+	border: 1px solid var(--line);
+	border-radius: 12px;
+	background: var(--raised);
+	color: inherit;
+	text-decoration: none;
+	overflow: hidden;
+	transition: border-color 0.15s, transform 0.15s;
+}
+.sites a:hover, .sites a:focus-visible { border-color: var(--color); transform: translateY(-2px); }
+.sites .shot {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	border-bottom: 1px solid var(--line);
+	background: #0d0f11;
+	object-fit: cover;
+	object-position: left top;
+}
+.sites h2 { display: flex; align-items: center; gap: 10px; margin: 16px 18px 4px; font-size: 1.2rem; }
+.sites h2 img { width: 22px; height: 22px; }
+.sites p { margin: 0 18px 18px; color: var(--quiet); }
+
+.together li, .more li { max-width: 72ch; padding: 7px 0; }
+.together li + li, .more li + li { border-top: 1px solid var(--line); }
+
+.mods { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; margin: 20px 0; }
+.mods a {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	height: 100%;
+	padding: 12px 6px;
+	border-radius: 10px;
+	color: var(--quiet);
+	font-size: 0.8125rem;
+	line-height: 1.25;
+	text-align: center;
+	text-decoration: none;
+}
+.mods a:hover, .mods a:focus-visible { background: var(--raised); color: var(--text); }
+.mods img { width: 56px; height: 56px; border-radius: 8px; image-rendering: pixelated; }
+
+@media (prefers-reduced-motion: reduce) { .sites a { transition: none; } .sites a:hover { transform: none; } }
+@media (max-width: 860px) { .mods { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 600px) { main { padding: 28px 16px 56px; } }
