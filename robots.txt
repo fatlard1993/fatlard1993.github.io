@@ -11,3 +11,4 @@ Sitemap: https://fatlard1993.github.io/dotfiles/sitemap.xml
 Sitemap: https://fatlard1993.github.io/home-page/sitemap.xml
 Sitemap: https://fatlard1993.github.io/web-game-framework/sitemap.xml
 Sitemap: https://fatlard1993.github.io/void-driller/sitemap.xml
+Sitemap: https://fatlard1993.github.io/land-ledger/sitemap.xml

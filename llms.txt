@@ -13,6 +13,7 @@
 - [home-page](https://fatlard1993.github.io/home-page/): a self-hosted browser start page, bookmarks as colored keys and one box that searches them and the web. Its own summary is at [llms.txt](https://fatlard1993.github.io/home-page/llms.txt).
 - [web-game-framework](https://fatlard1993.github.io/web-game-framework/): multiplayer web games that people join from their phones, on Bun and WebSockets. Its own summary is at [llms.txt](https://fatlard1993.github.io/web-game-framework/llms.txt).
 - [void-driller](https://fatlard1993.github.io/void-driller/): a retro sci-fi mining game, played alone or with others, on a server you run. Its own summary is at [llms.txt](https://fatlard1993.github.io/void-driller/llms.txt).
+- [land-ledger](https://fatlard1993.github.io/land-ledger/): a farm's records, kept on a map of the farm, on a machine of your own. Its own summary is at [llms.txt](https://fatlard1993.github.io/land-ledger/llms.txt).
 
 ## Optional
 
