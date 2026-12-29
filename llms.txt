@@ -15,4 +15,5 @@
 
 ## Optional
 
+- [Pandorical](https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/pandorical): the Minecraft mod most of the author's others stand on, which lets a server draw its own screens, blocks, keys and creatures
 - [ender](https://github.com/fatlard1993/ender-launcher): the Minecraft launcher that installs from ender index
