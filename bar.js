@@ -12,6 +12,7 @@
 		{ path: 'vanilla-bean-components', name: 'vanilla-bean-components', color: '#a3cc52' },
 		{ path: 'lldtdd', name: 'lldtdd', color: '#5fc98a' },
 		{ path: 'dotfiles', name: 'dotfiles', color: '#f0c674' },
+		{ path: 'home-page', name: 'home-page', color: '#3475b2' },
 	];
 
 	// A fork's site, or a copy run on someone's machine, isn't one of these
