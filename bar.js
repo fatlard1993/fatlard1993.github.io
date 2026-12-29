@@ -13,6 +13,7 @@
 		{ path: 'lldtdd', name: 'lldtdd', color: '#5fc98a' },
 		{ path: 'dotfiles', name: 'dotfiles', color: '#f0c674' },
 		{ path: 'home-page', name: 'home-page', color: '#3475b2' },
+		{ path: 'web-game-framework', name: 'web-game-framework', color: '#6b4fd8' },
 	];
 
 	// A fork's site, or a copy run on someone's machine, isn't one of these
