@@ -9,7 +9,7 @@
 		{ path: 'ender-index', name: 'ender index', color: '#3fd0b8' },
 		{ path: 'adawable', name: 'adawable', color: '#ef6fae' },
 		{ path: 'paude', name: 'paude', color: '#6cb0ee' },
-		{ path: 'vanilla-bean-components', name: 'vanilla-bean-components', color: '#a3cc52' },
+		{ path: 'vanilla-bean-components', name: 'vanilla-bean-components', color: '#a3cc52', short: 'vanilla-bean' },
 		{ path: 'lldtdd', name: 'lldtdd', color: '#5fc98a' },
 		{ path: 'dotfiles', name: 'dotfiles', color: '#f0c674' },
 		{ path: 'home-page', name: 'home-page', color: '#3475b2' },
@@ -72,9 +72,9 @@
 			position: relative;
 			flex: none;
 			align-items: center;
-			gap: 7px;
+			gap: 6px;
 			height: 36px;
-			padding: 0 10px;
+			padding: 0 7px;
 			white-space: nowrap;
 			cursor: pointer;
 		}
@@ -85,9 +85,9 @@
 		#site-bar i {
 			view-transition-name: site-bar-here;
 			position: absolute;
-			right: 10px;
+			right: 7px;
 			bottom: 0;
-			left: 10px;
+			left: 7px;
 			height: 2px;
 		}
 
@@ -101,7 +101,7 @@
 	`;
 	document.head.append(style);
 
-	const link = ({ path, name, color }) => {
+	const link = ({ path, name, color, short = name }) => {
 		const a = document.createElement('a');
 
 		a.href = path ? `${origin}/${path}/` : `${origin}/`;
@@ -114,7 +114,7 @@
 			a.append(icon);
 		}
 
-		a.append(name);
+		a.append(short);
 
 		if (path === here) {
 			const mark = document.createElement('i');
@@ -140,6 +140,18 @@
 	const current = bar.querySelector('[aria-current]');
 
 	if (current) bar.scrollLeft = current.offsetLeft - (bar.clientWidth - current.offsetWidth) / 2;
+
+	// A mouse's wheel only turns one way, and the bar's scrollbar is hidden
+	bar.addEventListener(
+		'wheel',
+		event => {
+			if (bar.scrollWidth <= bar.clientWidth || event.deltaX) return;
+
+			event.preventDefault();
+			bar.scrollLeft += event.deltaY;
+		},
+		{ passive: false },
+	);
 
 	// The next site is on its way by the time its link is pressed
 	const ahead = document.createElement('script');

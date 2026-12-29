@@ -1,7 +1,7 @@
 import { expect, test } from 'bun:test';
 
 const read = name => Bun.file(`${import.meta.dir}/${name}`).text();
-const sites = [...(await read('bar.js')).matchAll(/\{ path: '([a-z][a-z0-9-]*)', name: '([^']+)', color: '([^']+)' \}/g)];
+const sites = [...(await read('bar.js')).matchAll(/\{ path: '([a-z][a-z0-9-]*)', name: '([^']+)', color: '([^']+)'(?:, short: '[^']+')? \}/g)];
 
 test('the bar names sites', () => expect(sites.length).toBeGreaterThan(5));
 
