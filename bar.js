@@ -7,6 +7,7 @@
 (() => {
 	const SITES = [
 		{ path: 'ender-index', name: 'ender index', color: '#3fd0b8' },
+		{ path: 'pandorical', name: 'Pandorical', color: '#8c5ac6' },
 		{ path: 'adawable', name: 'adawable', color: '#ef6fae' },
 		{ path: 'paude', name: 'paude', color: '#6cb0ee' },
 		{ path: 'vanilla-bean-components', name: 'vanilla-bean-components', color: '#a3cc52', short: 'vanilla-bean' },

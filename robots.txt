@@ -3,6 +3,7 @@ Allow: /
 
 Sitemap: https://fatlard1993.github.io/sitemap.xml
 Sitemap: https://fatlard1993.github.io/ender-index/sitemap.xml
+Sitemap: https://fatlard1993.github.io/pandorical/sitemap.xml
 Sitemap: https://fatlard1993.github.io/adawable/sitemap.xml
 Sitemap: https://fatlard1993.github.io/paude/sitemap.xml
 Sitemap: https://fatlard1993.github.io/vanilla-bean-components/sitemap.xml
