@@ -14,10 +14,11 @@
 		{ path: 'lldtdd', name: 'lldtdd', color: '#5fc98a' },
 		{ path: 'dotfiles', name: 'dotfiles', color: '#f0c674' },
 		{ path: 'home-page', name: 'home-page', color: '#3475b2' },
-		{ path: 'web-game-framework', name: 'web-game-framework', color: '#6b4fd8' },
+		{ path: 'web-game-framework', name: 'web-game-framework', color: '#6b4fd8', short: 'web-game' },
 		{ path: 'void-driller', name: 'void-driller', color: '#f29b1d' },
 		{ path: 'land-ledger', name: 'land-ledger', color: '#6db56d' },
 		{ path: 'pain-map', name: 'pain-map', color: '#b23434' },
+		{ path: 'game-night', name: 'game-night', color: '#7a34b2' },
 	];
 
 	// A fork's site, or a copy run on someone's machine, isn't one of these
@@ -74,9 +75,9 @@
 			position: relative;
 			flex: none;
 			align-items: center;
-			gap: 6px;
+			gap: 5px;
 			height: 36px;
-			padding: 0 5px;
+			padding: 0 4px;
 			white-space: nowrap;
 			cursor: pointer;
 		}
@@ -87,9 +88,9 @@
 		#site-bar i {
 			view-transition-name: site-bar-here;
 			position: absolute;
-			right: 5px;
+			right: 4px;
 			bottom: 0;
-			left: 5px;
+			left: 4px;
 			height: 2px;
 		}
 
