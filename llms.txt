@@ -1,6 +1,6 @@
 # fatlard1993.github.io
 
-> Project sites by fatlard1993: ender index, a search for Minecraft mods and modpacks found where their source code lives, and the docs of adawable, paude, vanilla-bean-components, lldtdd and dotfiles.
+> Project sites by fatlard1993: ender index, a search for Minecraft mods and modpacks found where their source code lives, and the docs of the author's other work: Pandorical, the mod most of their Minecraft mods stand on, and their web apps, games and libraries.
 
 ## Sites
 
@@ -8,7 +8,7 @@
 - [Pandorical](https://fatlard1993.github.io/pandorical/): the Minecraft mod most of the author's others stand on, which lets a server draw its own screens, blocks, keys and creatures. Its own summary is at [llms.txt](https://fatlard1993.github.io/pandorical/llms.txt).
 - [adawable](https://fatlard1993.github.io/adawable/): a music studio that runs in the browser, for making songs with whoever is around. Its own summary is at [llms.txt](https://fatlard1993.github.io/adawable/llms.txt).
 - [paude](https://fatlard1993.github.io/paude/): Claude Code sessions you can reach from anywhere and work in together, the real claude CLI on your machine or a server, shared between terminals and browsers. Its own summary is at [llms.txt](https://fatlard1993.github.io/paude/llms.txt).
-- [vanilla-bean-components](https://fatlard1993.github.io/vanilla-bean-components/): reactive UI components in vanilla JavaScript, which adawable, paude and ender index are built from. Its own summary is at [llms.txt](https://fatlard1993.github.io/vanilla-bean-components/llms.txt).
+- [vanilla-bean-components](https://fatlard1993.github.io/vanilla-bean-components/): reactive UI components in vanilla JavaScript, which every app here is built from. Its own summary is at [llms.txt](https://fatlard1993.github.io/vanilla-bean-components/llms.txt).
 - [lldtdd](https://fatlard1993.github.io/lldtdd/): design documents whose claims run as tests. Its own summary is at [llms.txt](https://fatlard1993.github.io/lldtdd/llms.txt).
 - [dotfiles](https://fatlard1993.github.io/dotfiles/): every machine in the house, set up and kept up to date from one repo. Its own summary is at [llms.txt](https://fatlard1993.github.io/dotfiles/llms.txt).
 - [home-page](https://fatlard1993.github.io/home-page/): a self-hosted browser start page, bookmarks as colored keys and one box that searches them and the web. Its own summary is at [llms.txt](https://fatlard1993.github.io/home-page/llms.txt).
@@ -19,3 +19,5 @@
 ## Optional
 
 - [ender](https://github.com/fatlard1993/ender-launcher): the Minecraft launcher that installs from ender index
+- [pain-map](https://github.com/fatlard1993/pain-map): pains and the remedies proposed for them, ranked by how much each would help for the effort
+- [budget-visualizer](https://github.com/fatlard1993/budget-visualizer): a personal finance database made for one household, shared as it is
