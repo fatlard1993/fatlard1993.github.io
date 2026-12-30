@@ -17,6 +17,7 @@
 		{ path: 'web-game-framework', name: 'web-game-framework', color: '#6b4fd8' },
 		{ path: 'void-driller', name: 'void-driller', color: '#f29b1d' },
 		{ path: 'land-ledger', name: 'land-ledger', color: '#6db56d' },
+		{ path: 'pain-map', name: 'pain-map', color: '#b23434' },
 	];
 
 	// A fork's site, or a copy run on someone's machine, isn't one of these
@@ -75,7 +76,7 @@
 			align-items: center;
 			gap: 6px;
 			height: 36px;
-			padding: 0 7px;
+			padding: 0 5px;
 			white-space: nowrap;
 			cursor: pointer;
 		}
@@ -86,9 +87,9 @@
 		#site-bar i {
 			view-transition-name: site-bar-here;
 			position: absolute;
-			right: 7px;
+			right: 5px;
 			bottom: 0;
-			left: 7px;
+			left: 5px;
 			height: 2px;
 		}
 

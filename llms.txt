@@ -15,9 +15,9 @@
 - [web-game-framework](https://fatlard1993.github.io/web-game-framework/): multiplayer web games that people join from their phones, on Bun and WebSockets. Its own summary is at [llms.txt](https://fatlard1993.github.io/web-game-framework/llms.txt).
 - [void-driller](https://fatlard1993.github.io/void-driller/): a retro sci-fi mining game, played alone or with others, on a server you run. Its own summary is at [llms.txt](https://fatlard1993.github.io/void-driller/llms.txt).
 - [land-ledger](https://fatlard1993.github.io/land-ledger/): a farm's records, kept on a map of the farm, on a machine of your own. Its own summary is at [llms.txt](https://fatlard1993.github.io/land-ledger/llms.txt).
+- [pain-map](https://fatlard1993.github.io/pain-map/): pains and the remedies proposed for them, ranked by how much each would help for the effort. Its own summary is at [llms.txt](https://fatlard1993.github.io/pain-map/llms.txt).
 
 ## Optional
 
 - [ender](https://github.com/fatlard1993/ender-launcher): the Minecraft launcher that installs from ender index
-- [pain-map](https://github.com/fatlard1993/pain-map): pains and the remedies proposed for them, ranked by how much each would help for the effort
 - [budget-visualizer](https://github.com/fatlard1993/budget-visualizer): a personal finance database made for one household, shared as it is
