@@ -16,3 +16,4 @@ Sitemap: https://fatlard1993.github.io/land-ledger/sitemap.xml
 Sitemap: https://fatlard1993.github.io/pvp-dimensions/sitemap.xml
 Sitemap: https://fatlard1993.github.io/pain-map/sitemap.xml
 Sitemap: https://fatlard1993.github.io/minicraft/sitemap.xml
+Sitemap: https://fatlard1993.github.io/web-game-mother-hub/sitemap.xml
